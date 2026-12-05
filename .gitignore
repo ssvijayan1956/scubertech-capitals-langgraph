@@ -1,0 +1,23 @@
+# Secrets & environment files (NEVER commit real API keys)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local SQLite checkpoint databases
+*.sqlite
+*.sqlite3
+*.db
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
